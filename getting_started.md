@@ -8,7 +8,7 @@ Summarize it back to me before we write any code.
 
 ## creating skills
 *without history*
-Based ont he project I'm working on, what Claude Skills should I create?
+Based on the project I'm working on, what Claude Skills should I create?
 
 *with history*
 based on my recent sessions, what tasks am i doing repeatedly that should be skills instead of one-off prompts? for each one, suggest a skill name and what context it would need
@@ -45,6 +45,32 @@ Before you do any work, mention how you could verify that work.
 Please go back and verify all your work so far. 
 Make sure you used best practices, were efficient, and didn't introduce any issues.
 
+## Refactoring AGENTS.md (progressive disclosure)
+I want you to refactor my AGENTS.md file to follow progressive disclosure principles.
+
+Follow these steps:
+
+1. **Find contradictions**: Identify any instructions that conflict with each other. For each contradiction, ask me which version I want to keep.
+
+2. **Identify the essentials**: Extract only what belongs in the root AGENTS.md:
+   - One-sentence project description
+   - Package manager (if not npm)
+   - Non-standard build/typecheck commands
+   - Anything truly relevant to every single task
+
+3. **Group the rest**: Organize remaining instructions into logical categories (e.g., TypeScript conventions, testing patterns, API design, Git workflow). For each group, create a separate markdown file.
+
+4. **Create the file structure**: Output:
+   - A minimal root AGENTS.md with markdown links to the separate files
+   - Each separate file with its relevant instructions
+   - A suggested docs/ folder structure
+
+5. **Flag for deletion**: Identify any instructions that are:
+   - Redundant (the agent already knows this)
+   - Too vague to be actionable
+   - Overly obvious (like "write clean code")
+
 # References
 https://youtu.be/qOvc9IUKEIc
 https://www.youtube.com/watch?v=KWrsLqnB6vA
+https://www.aihero.dev/a-complete-guide-to-agents-md
