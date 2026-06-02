@@ -6,6 +6,14 @@ What is the core problem this solves? Who is this for? What does success look li
 
 Summarize it back to me before we write any code.
 
+**Alternative**
+[source](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md)
+Interview me relentlessly about every aspect of this plan until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one. For each question, provide your recommended answer.
+
+Ask the questions one at a time.
+
+If a question can be answered by exploring the codebase, explore the codebase instead.
+
 ## creating skills
 *without history*
 Based on the project I'm working on, what Claude Skills should I create?
@@ -69,6 +77,9 @@ Follow these steps:
    - Redundant (the agent already knows this)
    - Too vague to be actionable
    - Overly obvious (like "write clean code")
+
+## Product Requirement Document (PRD) to issues
+https://github.com/mattpocock/skills/blob/main/skills/engineering/to-prd/SKILL.md
 
 # References
 https://youtu.be/qOvc9IUKEIc
