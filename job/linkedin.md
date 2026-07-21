@@ -1,0 +1,1 @@
+Rewrite my LinkedIn headline, about section, and top 3 experience entries to rank in recruiter searches for [target role] in [industry]. Make every word earn its place. Current profile: [paste]

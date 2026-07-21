@@ -1,0 +1,1 @@
+Write a cover letter for [role] at [company] that opens with a hook instead of 'I am applying for'. Connect my specific experience to their exact needs and close with confidence. Keep it under 200 words. My background: [paste]. Job description: [paste].

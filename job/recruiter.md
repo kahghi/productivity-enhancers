@@ -1,0 +1,1 @@
+Act as a senior recruiter who screens 200 resumes daily. Rewrite my resume for [target role] at [type of company]. Replace every responsibility with a measurable achievement, cut anything generic, and make my value impossible to ignore. Resume: [paste]

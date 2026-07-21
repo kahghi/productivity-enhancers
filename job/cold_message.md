@@ -1,0 +1,1 @@
+Write a cold LinkedIn message to a hiring manager at [company] for a [role]. Lead with a specific insight about their business, connect it to my value, and end with a frictionless ask. Keep it under 80 words. My background: [paste].

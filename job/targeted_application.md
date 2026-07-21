@@ -1,0 +1,1 @@
+I want to land a role as [job title] in [industry] in [city/remote]. Build me a 7-day outreach plan targeting [company size/type] with specific job boards, search terms, and a daily action checklist I can execute immediately.

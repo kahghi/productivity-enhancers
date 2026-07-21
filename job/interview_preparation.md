@@ -1,0 +1,1 @@
+I have an interview for [role] at [company]. Give me the 8 most likely questions, a strong answer framework for each using my background, and 3 smart questions that signal strategic thinking. My experience: [paste].
