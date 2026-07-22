@@ -1,0 +1,1 @@
+Remove all unnecessary complexity from this text. Use shorter sentences, simpler words, and make every line easy to scan and understand. Text: [paste your text]

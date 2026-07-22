@@ -1,0 +1,1 @@
+Rewrite this to pass AI detection tools. Use natural phrasing, varied sentence structure, and human imperfections while keeping clarity. Text: [paste your text]

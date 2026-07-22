@@ -1,0 +1,1 @@
+Rewrite this text to sound natural and conversational. Remove robotic phrasing, corporate jargon, and overly formal language. Make it feel like a real person wrote it. Text: [paste your text]

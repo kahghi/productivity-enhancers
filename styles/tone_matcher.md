@@ -1,0 +1,1 @@
+Rewrite this in my voice. I write [describe your style: casual/bold/witty/direct]. Match that energy while keeping the same message. Text: [paste your text]
